@@ -7,3 +7,35 @@ body{
     background:rgb(109, 16, 34);
 }
 
+.movies{
+    filter:brightness(0);
+    transition: 0.5s;
+}
+.movies:hover{
+    filter: brightness(1);
+    
+}
+
+.drinks{
+    filter:brightness(0);
+    transition: 0.5s;
+}
+.drinks:hover{
+    filter: brightness(1);
+    
+}
+
+.wrapping{
+    filter:brightness(0);
+    transition: 0.5s;
+}
+.wrapping:hover{
+    filter: brightness(1);
+    
+}
+table,th,td{
+    font-size:x-small;
+    padding-left: 35px;
+    padding-right: 35px;
+    border:1px dashed lightgrey;
+}
